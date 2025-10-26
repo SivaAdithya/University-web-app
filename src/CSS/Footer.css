@@ -1,0 +1,19 @@
+.footer {
+  font-size: 15px;
+  font-weight: 630;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 15px;
+}
+
+.footer ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.footer li {
+  margin-right: 0;
+  margin-left: 10px;
+}

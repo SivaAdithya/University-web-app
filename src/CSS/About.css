@@ -1,0 +1,50 @@
+.about {
+  margin: 100px auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+}
+
+.left {
+  flex-basis: 40%;
+  position: relative;
+}
+
+.right {
+  flex-basis: 55%;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.play-img {
+  position: absolute;
+  max-width: 50px;
+  top: 50%;
+  left: 50%; /*Positions top left corner of image at the center of left div */
+  transform: translate(-50%, -50%); /*Moves up and left*/
+}
+
+.about h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #212ea0;
+}
+
+.about h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #071e43;
+  margin: 10px 0;
+  max-width: 400px;
+}
+
+.about p {
+  margin: 15px;
+  color: #676767;
+  font-size: 10px;
+}
